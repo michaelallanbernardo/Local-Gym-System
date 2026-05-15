@@ -41,7 +41,9 @@ export default tseslint.config(
         module: 'readonly',
         require: 'readonly',
         process: 'readonly',
-        __dirname: 'readonly'
+        __dirname: 'readonly',
+        console: 'readonly',
+        setTimeout: 'readonly'
       }
     },
     rules: {
